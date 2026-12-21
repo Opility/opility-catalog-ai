@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="320" viewBox="0 0 1280 320" role="img" aria-label="Opility Catalog AI — Product facts in. Multilingual listings out.">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#050b1f"/><stop offset="0.55" stop-color="#0a1533"/><stop offset="1" stop-color="#160b33"/>
+    </linearGradient>
+    <linearGradient id="orbit" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#22d3ee"/><stop offset="1" stop-color="#a78bfa"/>
+    </linearGradient>
+    <radialGradient id="core" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#e0faff"/><stop offset="0.45" stop-color="#22d3ee"/><stop offset="1" stop-color="#7c3aed"/>
+    </radialGradient>
+  </defs>
+  <rect width="1280" height="320" fill="url(#bg)"/>
+  <g fill="#ffffff" opacity="0.5">
+    <circle cx="90" cy="52" r="1.6"/><circle cx="300" cy="36" r="1.2"/><circle cx="560" cy="64" r="1.4"/>
+    <circle cx="820" cy="40" r="1.2"/><circle cx="1080" cy="70" r="1.6"/><circle cx="1210" cy="44" r="1.2"/>
+    <circle cx="180" cy="272" r="1.3"/><circle cx="700" cy="284" r="1.2"/><circle cx="1160" cy="266" r="1.4"/>
+  </g>
+  <g transform="translate(215 160)">
+    <circle r="46" fill="url(#core)">
+      <animate attributeName="r" values="44;48;44" dur="4s" repeatCount="indefinite"/>
+    </circle>
+    <g fill="none" stroke="url(#orbit)" stroke-width="2.5">
+      <ellipse rx="118" ry="44" stroke-dasharray="7 9" transform="rotate(-22)">
+        <animateTransform attributeName="transform" type="rotate" from="-22" to="338" dur="36s" repeatCount="indefinite"/>
+      </ellipse>
+      <ellipse rx="104" ry="104" stroke-dasharray="3 11" opacity="0.65">
+        <animateTransform attributeName="transform" type="rotate" from="360" to="0" dur="48s" repeatCount="indefinite"/>
+      </ellipse>
+      <ellipse rx="128" ry="52" transform="rotate(28)" opacity="0.8"/>
+    </g>
+    <circle cx="104" cy="-38" r="7" fill="#22d3ee"/>
+    <circle cx="-92" cy="62" r="5" fill="#a78bfa"/>
+    <circle cx="58" cy="96" r="4" fill="#e0faff"/>
+  </g>
+  <text x="400" y="138" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="54" font-weight="700" fill="#f4f7ff">Opility Catalog AI</text>
+  <text x="402" y="184" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="25" fill="#a5f3fc">Product facts in. Multilingual listings out.</text>
+  <text x="402" y="224" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="18" fill="#94a3c7">Ella, the e-commerce listing &amp; localization assistant · opility.com</text>
+  <rect x="402" y="244" width="120" height="4" rx="2" fill="url(#orbit)"/>
+</svg>
