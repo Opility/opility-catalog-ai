@@ -15,7 +15,6 @@ product facts you provide.
 [![TypeScript](https://img.shields.io/badge/TypeScript-5.9-3178C6?logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
 [![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-3.4-06B6D4?logo=tailwindcss&logoColor=white)](https://tailwindcss.com/)
 [![pnpm](https://img.shields.io/badge/pnpm-11-F69220?logo=pnpm&logoColor=white)](https://pnpm.io/)
-[![CI](https://github.com/Opility/opility-catalog-ai/actions/workflows/ci.yml/badge.svg)](https://github.com/Opility/opility-catalog-ai/actions/workflows/ci.yml)
 [![License: MIT (upstream)](https://img.shields.io/badge/license-MIT_(upstream_Dify)-blue.svg)](./LICENSE)
 [![Last commit](https://img.shields.io/github/last-commit/Opility/opility-catalog-ai)](https://github.com/Opility/opility-catalog-ai/commits)
 
