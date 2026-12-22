@@ -72,8 +72,8 @@ importers:
         specifier: ^9.1.7
         version: 9.1.7
       i18next:
-        specifier: ^23.16.4
-        version: 23.16.8
+        specifier: ^26.3.4
+        version: 26.7.2(typescript@5.9.2)
       i18next-resources-to-backend:
         specifier: ^1.2.1
         version: 1.2.1
@@ -115,7 +115,7 @@ importers:
         version: 1.1.6(react@19.1.4)
       react-i18next:
         specifier: ^12.2.0
-        version: 12.3.1(i18next@23.16.8)(react-dom@19.1.4(react@19.1.4))(react@19.1.4)
+        version: 12.3.1(i18next@26.7.2(typescript@5.9.2))(react-dom@19.1.4(react@19.1.4))(react@19.1.4)
       react-markdown:
         specifier: ^8.0.6
         version: 8.0.7(@types/react@18.3.24)(react@19.1.4)(supports-color@7.2.0)
@@ -2740,8 +2740,13 @@ packages:
   i18next-resources-to-backend@1.2.1:
     resolution: {integrity: sha512-okHbVA+HZ7n1/76MsfhPqDou0fptl2dAlhRDu2ideXloRRduzHsqDOznJBef+R3DFZnbvWoBW+KxJ7fnFjd6Yw==}
 
-  i18next@23.16.8:
-    resolution: {integrity: sha512-06r/TitrM88Mg5FdUXAKL96dJMzgqLE5dv3ryBAra4KCwD9mJ4ndOTS95ZuymIGoE+2hzfdaMak2X11/es7ZWg==}
+  i18next@26.7.2:
+    resolution: {integrity: sha512-RsOY3BeaCDdkk52NeJSFAXELQ2rQXBO/tOub6L8ue2ICPfR/FRDWDOfEDg4xMPd1SqO5goVYQ6i72qWEUB/PPw==}
+    peerDependencies:
+      typescript: ^5 || ^6 || ^7
+    peerDependenciesMeta:
+      typescript:
+        optional: true
 
   iconv-lite@0.6.3:
     resolution: {integrity: sha512-4fCk79wshMdzMp2rH06qWrJE4iolqLhCUH+OiuIgU++RB0+94NlDL81atO7GX55uUKueo0txHNtvEyI6D7WdMw==}
@@ -7580,9 +7585,9 @@ snapshots:
     dependencies:
       '@babel/runtime': 7.28.4
 
-  i18next@23.16.8:
-    dependencies:
-      '@babel/runtime': 7.28.4
+  i18next@26.7.2(typescript@5.9.2):
+    optionalDependencies:
+      typescript: 5.9.2
 
   iconv-lite@0.6.3:
     dependencies:
@@ -9064,11 +9069,11 @@ snapshots:
       clsx: 2.1.1
       react: 19.1.4
 
-  react-i18next@12.3.1(i18next@23.16.8)(react-dom@19.1.4(react@19.1.4))(react@19.1.4):
+  react-i18next@12.3.1(i18next@26.7.2(typescript@5.9.2))(react-dom@19.1.4(react@19.1.4))(react@19.1.4):
     dependencies:
       '@babel/runtime': 7.28.4
       html-parse-stringify: 3.0.1
-      i18next: 23.16.8
+      i18next: 26.7.2(typescript@5.9.2)
       react: 19.1.4
     optionalDependencies:
       react-dom: 19.1.4(react@19.1.4)
